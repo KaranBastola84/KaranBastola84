@@ -1,35 +1,5 @@
 <div align="center">
 
-<img src="" width="100%" alt="Karan Bastola — profile banner" />
-
-<br />
-
-<a href="https://git.io/typing-svg">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=7F77DD&center=true&vCenter=true&width=720&lines=Frontend+Developer+%7C+React+%26+TypeScript;Building+Useful%2C+Maintainable+Web+Applications;Exploring+.NET%2C+APIs%2C+and+Software+Architecture"
-    alt="Frontend developer, building web applications and exploring software architecture"
-  />
-</a>
-
-<p>
-  <a href="https://karanbastola.com.np">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-7F77DD?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/karan-bastola-8052b9307">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:bnstkaran84@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/KaranBastola84">
-    <img src="https://img.shields.io/badge/GitHub-Explore_projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-</p>
-
-</div>
-
----
-
 <div align="center">
 
 ## About Me
@@ -145,27 +115,6 @@ I value readable code, thoughtful user experiences, and practical solutions to r
     </td>
   </tr>
 </table>
-
----
-<div align="center">
-  
-## Experience
-
-</div> 
-
-### Frontend Engineer — BookMyTest
-**January 2025 – May 2025**
-
-- Developed responsive React interfaces for a live test-booking platform.
-- Implemented protected routes and integrated JWT-based authentication.
-- Collaborated on booking and scheduling workflows through four development sprints.
-
-### Frontend Developer Intern — ING Skill Academy (SMaRC)
-**June 2026 – August 2026**
-
-- Built a farm-design interface using React and Tailwind CSS.
-- Worked on an interactive grid/canvas experience connected with a hardware-oriented project.
-- Explored frontend communication with physical systems and real-time plant-detection updates.
 
 ---
 <div align="center">
